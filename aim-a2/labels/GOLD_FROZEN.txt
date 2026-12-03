@@ -1,0 +1,3 @@
+gold_set.csv frozen 2026-11-29 13:06 UTC, before any text-model output.
+sha256 0f5e7e987aab19ad50dccf3f909aa637eb78125d1ac5e3ec2bf399a7ee4796fd
+Labeller A: Raven (100 items; reasons for 20 borderline items). Labeller B: none yet.

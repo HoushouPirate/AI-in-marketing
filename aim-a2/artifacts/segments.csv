@@ -1,0 +1,5 @@
+segment,customers,orders,value_brl,mean_value_brl,median_recency_days,late_share,bad_review_share,customer_share
+"One-time, high value",13293,13293,4419867,332.496,120.0,0.067,0.144,0.314
+"One-time, older, low/mid value",18717,18717,1469472,78.51,180.0,0.035,0.101,0.441
+"One-time, recent",9207,9207,722987,78.526,35.0,0.089,0.132,0.217
+Repeat buyers,1178,2478,355863,302.091,107.0,0.081,0.178,0.028

@@ -1,0 +1,11 @@
+# Raw Olist data (download separately, see README)
+aim-a2/data/raw/*
+!aim-a2/data/raw/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+
+# Large non-coursework files kept out of the repo
+archive*.zip
+Исследование.xlsx

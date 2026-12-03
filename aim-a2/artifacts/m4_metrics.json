@@ -1,0 +1,114 @@
+{
+  "n_gold": 100,
+  "label_counts": {
+    "A": 37,
+    "L": 22,
+    "P": 16,
+    "O": 15,
+    "N": 10
+  },
+  "cv": "repeated stratified 5-fold x10 on the 100 gold items",
+  "methods": {
+    "majority": {
+      "macro_f1_mean": 0.108,
+      "macro_f1_95ci": [
+        0.104,
+        0.114
+      ],
+      "per_class_recall": {
+        "L": 0.0,
+        "P": 0.0,
+        "O": 0.0,
+        "A": 1.0,
+        "N": 0.0
+      }
+    },
+    "word_list": {
+      "macro_f1_mean": 0.538,
+      "macro_f1_95ci": [
+        0.378,
+        0.745
+      ],
+      "per_class_recall": {
+        "L": 0.64,
+        "P": 0.38,
+        "O": 0.33,
+        "A": 0.78,
+        "N": 0.8
+      }
+    },
+    "tfidf": {
+      "macro_f1_mean": 0.537,
+      "macro_f1_95ci": [
+        0.409,
+        0.749
+      ],
+      "per_class_recall": {
+        "L": 0.55,
+        "P": 0.44,
+        "O": 0.33,
+        "A": 0.86,
+        "N": 0.6
+      }
+    },
+    "lsa": {
+      "macro_f1_mean": 0.554,
+      "macro_f1_95ci": [
+        0.372,
+        0.755
+      ],
+      "per_class_recall": {
+        "L": 0.59,
+        "P": 0.44,
+        "O": 0.47,
+        "A": 0.7,
+        "N": 0.7
+      }
+    }
+  },
+  "best_learned_method": "lsa",
+  "beats_word_list": false,
+  "agreement": {
+    "n": 100,
+    "percent_agreement": 0.85,
+    "kappa": 0.799,
+    "kappa_first_pass": 0.786,
+    "confusion_A_rows_B_cols": {
+      "L": {
+        "L": 16,
+        "P": 5,
+        "O": 1,
+        "A": 0,
+        "N": 0
+      },
+      "P": {
+        "L": 1,
+        "P": 16,
+        "O": 4,
+        "A": 0,
+        "N": 0
+      },
+      "O": {
+        "L": 0,
+        "P": 0,
+        "O": 9,
+        "A": 1,
+        "N": 0
+      },
+      "A": {
+        "L": 0,
+        "P": 0,
+        "O": 0,
+        "A": 37,
+        "N": 3
+      },
+      "N": {
+        "L": 0,
+        "P": 0,
+        "O": 0,
+        "A": 0,
+        "N": 7
+      }
+    }
+  }
+}

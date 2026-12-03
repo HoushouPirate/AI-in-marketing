@@ -1,0 +1,109 @@
+item,review_id,order_id,split,review_score,stratum,pool_size,review_comment_title,review_comment_message
+1,e725b931286dffb6e551e20b56b49c1f,b7775ddf9a56a4bbabff3e2e84c08b07,train,5.0,4-5,15724,,Produto de otima qualidade e o melhor chegou muito antes do prazo. Satisfeitissima.
+2,3a36f699ff17d318607904fc7ac9099d,005059edee63c8c708ba61910793b31b,valid,3.0,3,2121,,bom
+3,fd3d03c6a501c1b3de0bf420354ab595,8c3a0f92a654ef1a5062138245e23887,train,5.0,4-5,15724,,show 
+4,4a028d1cd4e952654c0f77e39e08d80f,121191d52387cd00dc63011edaeb8af2,train,3.0,3,2121,,"Boa tarde, o correio retornou com o meu produto para o fornecedor. Como faço para que seja enviado novamente?"
+5,e13e0bbc9acb96d3ac85911509d22504,43c1be92476a64a1b407df92c9a8c903,train,3.0,3,2121,,recebi antes do prazo; o produto original otimo
+6,28053bd1553ef05656854c1c6309b60e,a17ad45b2b8e8e73cdcc323bd9b90b49,valid,1.0,1-2,5535,,"Infelizmente minha avaliaçao e negativa pq o controle veio com defeito, ele funciona mas a tampa da caixa das pilhas nao fecha, esta sem pressao de modo que dificulta o manuseio, espero a troca"
+7,7dc413fa659b6a02a3a4d275972d458c,05fcd933547be81890bc4d62357fdf3f,train,1.0,1-2,5535,,O produto veio sem a embalagem
+8,ea04bb2bcf6bd9d14fa183ac5fb69419,4c643df416c8fdc4033716fa0c058c81,train,5.0,4-5,15724,,"Produto entregue antes do prazo, maior quantidade e menor preço."
+9,1d1ec149388b600d4f97f5796412e6e4,a01ca80edfd6ef1c7acefbef55ac7031,valid,1.0,1-2,5535,,O produto foi entregue com defeito. O prazo de 48 horas já passou e não recebi nenhuma ligação.
+10,c63fde3b651a1b706ed056c1fb8f4aca,e8899387e52fb6a10ae971c69eb09bf5,train,2.0,1-2,5535,,Não tenho como avaliar se ainda não estou de posse do produto. Qual a previsão de chegada?
+11,255c11650ef50f1a5468292073eec8e0,100cd7893daf3992dc9d95b595c713c5,train,1.0,1-2,5535,,Recebido conforme esperava
+12,652ab096011ff771eb3948b10f633581,e298159aa5f22e9d556add24a66be952,valid,1.0,1-2,5535,,"Não recebi o produto, e no site consta como entregue."
+13,d8fd951fdbe31fe1494300e3ac98c121,ffc4072a9ea36a3341efa25b69c449eb,train,5.0,4-5,15724,,Boa loja recomendável 
+14,ada327898b508738fab836be801ae35b,b40cc33d658c4e802526de2bf8a56d43,train,2.0,1-2,5535,,Kd o rôdo?
+15,b83622b6a6bfe29c3bf1567272896213,0d82bda1c67bfa6b3926bcbeb8177932,valid,5.0,4-5,15724,,Bom atendimento
+16,670f77a2c95febd86430842c82a7e85e,cd6cdd3e527f46113dcab23d5f27c0fe,train,2.0,1-2,5535,,Entrei em contato com empresa que entregou o produto que veio faltando 1 toner. Pois tentei contactar no dia que chegou a encomenda para Lojas lannister porém não tem canal para fazer reclamação. 
+17,40539aeb639ac485cafd6ae2c1fa8800,f85e82f7a3b6d26dc7d16b7c2c39b31a,train,5.0,4-5,15724,,s
+18,7e75d435efbce28518eb51486dfdfc02,5a0523870f53c30566d587fc8969159b,train,5.0,4-5,15724,,RECEBI MUITO ANTES DO PREVISTO
+19,4066a28eefe9e750aa01ad19ab2fe494,0f8e3095c3090d9cad1011fb6368b7e3,train,1.0,1-2,5535,,O meu pedido ainda não chegou 
+20,58adbaf558829975e02c0798a1f86035,f381b146cd69cbb80f44820235eb06a8,train,1.0,1-2,5535,,Não recebi a totalidade da compra
+21,5bb6971cc3f8a16a55cc9048333daf48,bf6ae1909b2e970bb1c4f1119b324b64,valid,3.0,3,2121,,FIQUEI TRISTE E ANSIOSO POIS O CÓDIGO DE RASTREAMENTO NÃO ME INFORMAVA ONDE ESTAVA O PACOTE MAS CHEGOU POREM COM UM DIA DE ATRASO. ESTOU SIM SATISFEITO POIS PROBLEMA FOI DOS CORREIOS E NÃO DO VENDEDOR
+22,989264ac841887c932b37953d426e5c0,5e01885b1098b78c3631fe7653e3ae58,train,5.0,4-5,15724,,otimo produto
+23,63fe749565f3523c3315875954399273,d71fc3033bc27e81b5a946294eb577dc,train,2.0,1-2,5535,,"Comprei o espeto flex e o estinho flex.
+o Espeto flex giratório não chegou ainda."
+24,e408a4e4d994f6a92c6f052c8390b488,a523c396a29386423aa594fe448ca713,train,3.0,3,2121,,tudo certo recebi o produto
+25,68478d8519bcfdacf7049b12c949037d,6eef2bd233930b2b589daae3b4563eb2,train,5.0,4-5,15724,,Bonito ficou ótimo em minha mesa de jantar.Entrega no prazo eu recomendo.
+26,d445c6c8c6e651bf7450c1a56ca0050f,dcddaf0d2359e8b282ad24f1d84857bc,train,1.0,1-2,5535,,o produto só foi entregue bem fora do prazo.
+27,4e8ec5e3b092cb15bca7f7e5f9135412,f01bca7e8e6bedab1bbcee4ccddca238,train,3.0,3,2121,,produto bom forte mais tem hora que funciona tem hora que não com poblema na tomada mais fora isso muito boa maquina
+28,13c6f75d894aa7ff183be9e6fb787557,ee97923b6c1439e110fab51fb70c78b9,valid,4.0,4-5,15724,,"Chegou no prazo certo d de ótima qualidade. Recomendo, veio com 4 pilhas"
+29,23aafb33fe6fa8ccf9f9dd06b010b9fc,82e098e90be56ba3b67aca2e1ba26fdb,valid,2.0,1-2,5535,,"O maior problema foi ter de buscar o produto nos correios, que não era o da minha cidade. Absurdo ter de pagar um frete que não é barato e não receber o produto em casa."
+30,8113fac870c3093860e8deeac2ef8520,ad926ae0ce086bc0ae23f92128253ede,valid,4.0,4-5,15724,,"Parabéns pelo prazo.
+"
+31,a0d614cf2b8c97674f3b0a549d047248,57497f963890881878c6c1e61af37960,valid,1.0,1-2,5535,,"entregaram o pedido, mas veio faltando uma peça, a placa P19, só enviaram a placa P17, quero o pedido completo, pois eu paguei por ele e não or uma parte."
+32,4e2f8754dcd1c225118bdb09ac5c7098,705de20d99bad1d33f30357181b9e9ad,train,3.0,3,2121,,"Achei o produto muito pequeno, e o material fraco.Como os produtos do baratheon são de ótima qualidade deixou a desejar."
+33,fff46a81581165f634f0e05cfdfde91d,bdf2706f341d19f5943d9a5c7355d045,train,5.0,4-5,15724,,"Nem acreditei quando conferi o produto, chegou muito rápido"
+34,0bbf094e82e66237544fd0c8624cf0d3,21f4a37ec131158f1615d0f186f190af,train,1.0,1-2,5535,,Fiz o cancelamento da compra há 13 dias (Data em posto esse comentário). E até agora não cancelaram minha compra no cartão.
+35,1132c09339698963ce816678bc71fbb9,a7e2b533f4bf5f5ded309f01bb300730,valid,5.0,4-5,15724,,"Serviço muito ágil, fácil de navegar no site e entrega antes do prazo indicado. "
+36,310924d61bed382d92df2c21084083ab,b07725548a706259d0cbc2aeaa780e18,train,1.0,1-2,5535,,as especificacao do produto diz cer couro e o que recebi é material alternativo
+37,dc28a078e4a46ead53fb07649361f319,550a829a6ba3991905c34d5c15b2f50e,train,5.0,4-5,15724,,"Foi entregue antes do prazo, o que me surpreendeu."
+38,c5a92e31e5f3830a857c19062825a1af,d00d7bc5d6fa2124037aaf4eb5be0a0e,train,4.0,4-5,15724,,show.
+39,4488aeefe49359f73c6b65bb6c831bff,01ba82170ebb683c73793bb809bbf1b9,valid,2.0,1-2,5535,,"Fiz duas compras uma chegou e a outra estou com problema na entrega, não consigo contato por e-mail ou por telefone para reclamar."
+40,936f4a2df5b074b87cb917635bea4464,0d85f60a7eb6eff92a2c8363050cc7b2,train,1.0,1-2,5535,," Estou muito insatisfeito com você , quero o meu dinheiro de volta, já faz um mês e quiser dias e esse produto não chegou ainda isso é muito vergonhoso . "
+41,4021641c32009e4433e9efcd96a15c39,c34669131c7b65bd32282de48c9d4112,train,3.0,3,2121,,Bom 
+42,9b3c0998e6c9cf7d5e927bfbe6f2f045,ce6e8af063580cc9f902fd9c1d171c33,train,2.0,1-2,5535,,"Comprei o produto. por espelho decorativo,e não acrílico e pelas fotos da imagem ilustrativa,os círculos pareciam maiores,mas como não continha esta informação na descrição não posso reclamar por isso"
+43,0dc592136d4b2753628f84a5cffcdd9c,0ea360b42c5a190e93cf980fe3e1b736,valid,1.0,1-2,5535,,O produto não corresponde às expectativas. A qualidade é muito aquém da descrição do produto.
+44,6517c693181694c01e681b2cdd960d0c,15735c67370744a57eb8978014aead04,train,5.0,4-5,15724,,O produto chegou no prazo e bem embalado
+45,369c12054baf08c6c1e7ccf1a0fc3988,6e80500cf8aa7894a6e56a436ee785d2,train,1.0,1-2,5535,,Comprei e paguei por dois kits é só recebi 1
+46,fa9715b09fd369c3aa58fa72c676bf3c,e7834b339f0ee60fd64151e9ca2c6376,train,1.0,1-2,5535,,"Comprei duas capinhas e duas películas, mas foi entregue somente uma capinha."
+47,e25cd5d1b87ed4de8b8bf4855588452d,8a24246c79463794ce357f7adc2eb5dc,train,5.0,4-5,15724,,"Ainda não testei o produto, mas a experiência de realizar a compra foi muito boa..
+Não conheço nenhum ecommerce q forneça a mesma experiência"
+48,29aaf763d139f325574aa24b37713c42,b75a6018e7dd4580ea41116341ec362f,valid,2.0,1-2,5535,,"O produto foi entregue sim, inclusive antes do prazo. Veio exatamente o que escolhi, mas o produto veio com falha, parecendo até que já tinha sido usado. Deveriam ter mais cuidado e embalar melhor. "
+49,d3b76c7ba587185964e52217ff8ad3df,d229d9c8f88ad9cb25a36803dc7a9a90,train,4.0,4-5,15724,,"Apenas um espelho veio riscado, mas, só deu para perceber depois de retirada a película "
+50,6b667c97d9dbb57b0d3dd327934177c1,1f6a5335ecf1406eea5f2cccc0c5946f,valid,2.0,1-2,5535,,O mosquiteiro é diferente do que eu comprei. A ilustração mostra a peça com aro de diâmetro maior e com o tecido bem franzido. O que recebi é como um funil. Detestei. 
+51,6217fb5bbfd21073a74bce0d81e7e47b,a512132380fbd3ae24feca8ee9512efa,train,1.0,1-2,5535,,"Foi comprado 2 unidades e só veio uma, mandei 4 email pro vendedor e até agora sem resposta"
+52,b0c2ebd800ccda9870cd0b8ddaf26005,97b75ddaf041b0f141f0dc8617f58661,train,1.0,1-2,5535,,"Simplesmente vc paga por 2 produtos mas a loja/site entrega um e te cobra pelos 2.
+Impressionante!!!"
+53,a84addd1ebc8b96b701e6034cd3f8daa,e49d2358f7bb8587895c7cb6cd635396,valid,1.0,1-2,5535,,"Se eu soubesse que iria demorar tanto para chegar o produto chmais tinha comprado nesta loja. O produto chegou hoje, e veio quebrado! É lamentável! "
+54,f5b889f7357ca0f0939f343f3dab5e61,95eba7f91699dbaf0acd3ab3f70785c1,train,1.0,1-2,5535,,"O produto ficou 10 dias com status de aprovação de pagamento, enviei email duas vezes e não obtive resposta, tive que ligar no SAC para poderem entrar em contato com o vendedor para verem o pq?"
+55,075010dfd0052001a0b53fb91ca04c81,98e84c5fef5422dde7fa1927c43adab0,train,1.0,1-2,5535,,"Não tô satisfeita ,o prazo era até dia 02 de janeiro é não chegou até hj ,um absurdo vc paga frete para isso"
+56,38b16de1f876bd4273aac0cfa8961775,c496b1ddd286b59e5334364656ac60d7,valid,5.0,4-5,15724,,tudo ok
+57,18c3fac1df56e564d42bbf1a864b469a,c45f7f1c4d9122d148c823d6e660c375,train,1.0,1-2,5535,,"Foi entregue somente um dos transformadores, entregue o de 3500 va e falta o transformafor de 5000va"
+58,ef91469e8a6a02e64b6e3052a6371690,80d36d94a5ac668fd0479b5e848207c9,train,5.0,4-5,15724,,"A princípio tudo certo, ainda não testei pois eh um presente para o Natal."
+59,e19f31db602ae8378c04a6d0608aa476,00d03eb3425f41a599ae2f788e23c07f,train,1.0,1-2,5535,,"LOJA NÃO CONFIÁVEL, MEU PRODUTO NÃO FOI ENTREGUE."
+60,8768ba18057423d45d8dc909d5993587,2606fd314bc04c4e20265d5c09750f67,train,5.0,4-5,15724,,Adorei recomendo.
+61,dc3aaad68b58bce0ed4313eecb917694,e32090de3a5936c84fa211a2b22342ad,train,3.0,3,2121,,"Produto entregue dentro do prazo e sem problemas. A qualidade do produto não é boa, as camadas de espuma EVA foram coladas desalinhadas com a concha externa de ABS havendo sobra na parte frontal."
+62,419ad0bca36f52cf9b91262de3394564,bc0e0c28cbe995798d3afb7c7c75d269,train,5.0,4-5,15724,,"Excelente compra, vendedor excelente, entrega dentro do prazo. Estou muito satisfeito e recomendo."
+63,d61b85a4c8abdf184a4acb37dceb3458,1ac07c9b7a1884eef11bf47d3630dd74,train,3.0,3,2121,,"Demorou pra chegar, mt barulhento...resolve o problema "
+64,6e0b1f8e0de9fc84b3586033d02e333a,04d545b51bf8586200b03f1e22db97e2,train,3.0,3,2121,,"fixação média, mas bons para o cotidiano"
+65,2d173a8f907865e28debf791841a749d,65109cdae10193f20ee3c0f717cb349a,valid,3.0,3,2121,,"bom dia, queria ver sobre a entrega do meu suporte de tv."
+66,370bc79835261146c69c5827249a1329,2f80f814bc64931dfec546e11216cbef,train,5.0,4-5,15724,,"Era o que eu esperava, bonita, facil instalação.
+"
+67,b3965178da61685be9c8d8d18ab9b21b,45056f9c6ae664d816c385b9f2d2c1f8,train,3.0,3,2121,,O manual veio todo em.ingles outra coisa.alguem mexeu na mercadoria no trafego talvez para testa lo 
+68,4efea8a9c1bc5e0598c5e9517773dd1c,50013835d7b14aefb452825864d3e414,train,5.0,4-5,15724,,Chegou tudo direitinho e antes do prazo. 
+69,e4a56bf7908dcbebd5a7c31deb96867c,c7b67fac688e3c0755a4255cb2919797,valid,5.0,4-5,15724,,"Ótima loja, entregaram antes do prazo, produto veio conforme o pedido, já instalado e funcionando perfeitamente."
+70,e9436cb5f0ea678eef225db9a32b5be4,b90e14223088b3ffba011828a64a73ca,train,5.0,4-5,15724,,Muito bom ! Chegou no prazo ! Adorei !
+71,605050943e6b21830e963c00bd118eb9,16bf4bebb63fe2842793fa1e3fbb83d9,train,4.0,4-5,15724,,"Gosto muito de compra nas logas lannister, entregam rápido, recomendo."
+72,2a6fb56f0457099b35a365b4b0670e72,6afee4d1cd8a4356cf91e4d9247824f4,train,3.0,3,2121,,Eu ja tinha comprado um mas era maior esse que veio agora e bem menor do que o anterior
+73,6868cf8c08e93771d52ce3903b851b23,491a13233c0ef7bc510a3e3703e5c226,train,3.0,3,2121,,"Aparentemente um bom produto, ainda não tive tempo de testar."
+74,aad4fe10234f66b2c3711acedeb8e4d9,c2be39a9987d992896de790f005d1bf4,train,3.0,3,2121,,O produto ainda nao foi entregue!!!
+75,07d87e29d24470587d2dc3d319e9107a,d1014219440f60c0dafbedd79215e002,train,4.0,4-5,15724,,Atende as espectativas
+76,42eb7e9046ee17c4b5113d4d04c988fe,4550a99f6056026fc76c5030f0f45fe6,train,3.0,3,2121,,Ainda não recebi o produto.
+77,0f2b56179e476d0ce1597ffd85b93a50,7e28e4a5d04102555a032a3d0fa1a4dc,train,5.0,4-5,15724,,Normalmente parceiros das lojas entregam no limite do prazo. Porém recebi o produto em três dias. Na caixa recebi ainda um extensor de IR não mencionado que pensei que teria que comprar a parte.
+78,f83371cb454015c8064bb99b6dfd87d6,88b36969638ed8c7af9be0f985d142d1,train,1.0,1-2,5535,,"Não recebi produto ... 
+Status está como recebimento dia 27/Outubro
+Aguardo retorno "
+79,1d65458e4c3b987d742e43d5000209eb,112111a8d83244d48e6fa1bfe62a8155,train,5.0,4-5,15724,,"Loja muito boa, já comprei algumas vezes, sempre recebo os produtos no prazo de entrega...
+Recomendo."
+80,003ed99dfd12f7fcfa720ed0296f3fc4,c78b7d2ec9206abfd9d1853a97deaa07,train,3.0,3,2121,,"Excelente produto, somente o frete q/ foi muito salgado. Porém o produto, é de qualidade!..."
+81,f471923112d226a4cee42d1aa1b0cd58,a96843a8dacaebe8ab691a745032daf5,train,5.0,4-5,15724,,Sim
+82,44d53f15929dee0ee3e806f5a5e34b92,4dee0af7a42637f58cde016b73d93216,train,5.0,4-5,15724,,Entrega rápida
+83,21e25307228a79be50002e962b86ac51,73a331a84d88cbe29024744ea908b253,valid,2.0,1-2,5535,,"A entrega ocorreu dentro do prazo, destarte, o prazo máximo estipulado, quase me fez desistir da compra. O produto não atendeu minhas expectativas: som péssimo; foco não ajusta; causa tonturas..."
+84,802dd91faa67e4193ae4238e6e095d0e,ca4eb4e29e846ee17d6d1b96b28acabc,valid,1.0,1-2,5535,,Recebi outro produto no lugar....a nota fiscal veio correta com a descrição porém quando abri a embalagem mandaram um prato de bolo de vidro com tampa. Aguardo a lannister resolver o problema. 
+85,c48adb66e492dba2511d13d6007f18a8,92e3bc2d87e3b3c8d2357a4525d5af8b,train,1.0,1-2,5535,,"Recebi o produto diferente do que estava na oferta, já solicitei o reembolso do meu valor e até agora não obtive nenhuma resposta para solução."
+86,1bb2ed2053331b349c6551c6277fa9d2,86200deb58eb0b29e666114e87e76302,train,3.0,3,2121,,Pedido entregue no tempo certo 
+87,70c59e65b586be2a27ea7d7b07c8eab5,f5c7fcc9933ae8861462ee79735d9993,train,1.0,1-2,5535,,"Pedido prometido para 22/12, ainda não recebido."
+88,b2b9b427bb5b13fc68fb965a61281aea,2660e4e0c99dc944d9935e3b8781d81b,train,1.0,1-2,5535,,"O único problema foi que me cobraram um frete absurdo, para não entregarem na minha residência."
+89,e4850cb04e31613512d4a621627d6c19,8e1ded141534096603108f1ee5c27735,valid,1.0,1-2,5535,,"Não gostei do produto, solicitei a devolução pelo site da lannister, informaram que em 48 horas iriam dar o retorno e até o momento ninguém se manifestou. Quero devolver o produto."
+90,5714233d6168fded118734eeef8ca153,31c4bc4f07ff54c35fce88b58ac90113,train,5.0,4-5,15724,,Muito bom
+91,9b23daa05239c2a78189e02887fe00dd,e417011226af2bd3a4a21d51b2818e36,train,5.0,4-5,15724,,Produto veio certo como vi na foto e chegou antes do prazo. Gostei bastante!!!
+92,cfc765d57af50540a4950860979ca31f,e08046f2dbca22a1bdd54b791297e859,train,5.0,4-5,15724,,gostei do produto e chegou dentro do prazo
+93,87b2f4d0eb7c72ffb033082ec7674e20,b9f985da9b5605e8f6b1fb0558b8c88a,train,5.0,4-5,15724,,Adorei!
+94,5a706091de69aa8a7c81e10af3ab9760,1dcb1b82de3a13d219b6c84a8ca45b8c,train,5.0,4-5,15724,,Produto entregue.
+95,be742b9ee61f3cff7102c135efa6eb81,6042aab766ef2c352f7b2aae4e1f9290,train,2.0,1-2,5535,,"Recebi o produto dentro do prazo. Mas solicitei o reeembolso e vou fazer a devolução pois o produto nao confere com o mostrado no site, não tem o nome do mickey dentro e a xícara esta mal pintada."
+96,f34a64e361d023b1779d67d1b307d1a5,60058a96e9d74aba1c66b86edbd0535e,train,5.0,4-5,15724,,Gostei chegou no prazo sem burocracia
+97,312e9a967dc9a28a31843fbae0223f60,92068bbee229d1ee120976bbfc4fb4c4,train,5.0,4-5,15724,,Muito antes do esperado
+98,1458c2f2e4418ad8be2e1d7b01cf582c,340faabdffbbb1609243e82b523fd315,train,1.0,1-2,5535,,"fiquei desapontado com o produto, foi solicitado conforme mostra o modelo e recebemos outro, manchado, riscado, parecia que ja estava em uso... muito triste, ligamos e fomos passado de para outros e.."
+99,1e7e46ff7a27fd93bd8fb66fec88257e,0f44bed17f819c79f48b9d260406a445,train,5.0,4-5,15724,,Produto maravilhoso! Amei
+100,93bd866cbaa9e658cb74573b70e2cfd2,8e0167d93d1c6bdf4595ee876ac8a842,train,3.0,3,2121,,"a pulseira veio no tamanho errado, eu comprei g e veio m. no dia que entregram tentei contato para solicitar troca e até agora nada. aguardo retorno."

@@ -1,0 +1,187 @@
+{
+  "decision": "D2",
+  "slice": "ALL",
+  "n_train": 43426,
+  "n_valid": 13624,
+  "base_rate_train": 0.0565,
+  "base_rate_valid": 0.0975,
+  "threshold_p_star": 0.25,
+  "c": 2.5,
+  "m": 40.0,
+  "e": 0.25,
+  "model_chosen": "gbm_deeper",
+  "candidates": {
+    "logistic": {
+      "auc_train": 0.7274,
+      "auc_valid": 0.7189
+    },
+    "gbm_shallow": {
+      "auc_train": 0.8009,
+      "auc_valid": 0.722
+    },
+    "gbm_deeper": {
+      "auc_train": 0.8402,
+      "auc_valid": 0.7289
+    }
+  },
+  "auc": {
+    "rule_train": 0.6391,
+    "rule_valid": 0.6606,
+    "rule_valid_95ci": [
+      0.6427,
+      0.6777
+    ],
+    "model_train": 0.8402,
+    "model_valid": 0.7289,
+    "model_valid_95ci": [
+      0.7143,
+      0.7422
+    ]
+  },
+  "accuracy_if_predict_nobody_late_valid": 0.9025,
+  "orders_above_threshold_valid": 1182,
+  "net_value_per_1000_contacts_valid": {
+    "everyone": -1525.0,
+    "rule_top10": -826.0,
+    "model_top10": 378.0,
+    "nobody": 0.0
+  },
+  "equal_budget": [
+    {
+      "budget": "top 5%",
+      "contacts": 681,
+      "who": "rule",
+      "precision": 0.1542,
+      "precision_95ci": [
+        0.1278,
+        0.1806
+      ],
+      "recall": 0.079,
+      "lift": 1.58,
+      "TP": 105,
+      "FP": 576,
+      "FN": 1224,
+      "TN": 11719,
+      "net_per_1000_brl": -958.0
+    },
+    {
+      "budget": "top 5%",
+      "contacts": 681,
+      "who": "model",
+      "precision": 0.3568,
+      "precision_95ci": [
+        0.3193,
+        0.3914
+      ],
+      "recall": 0.1828,
+      "lift": 3.66,
+      "TP": 243,
+      "FP": 438,
+      "FN": 1086,
+      "TN": 11857,
+      "net_per_1000_brl": 1068.0
+    },
+    {
+      "budget": "top 10%",
+      "contacts": 1362,
+      "who": "rule",
+      "precision": 0.1674,
+      "precision_95ci": [
+        0.1446,
+        0.1891
+      ],
+      "recall": 0.1716,
+      "lift": 1.72,
+      "TP": 228,
+      "FP": 1134,
+      "FN": 1101,
+      "TN": 11161,
+      "net_per_1000_brl": -826.0
+    },
+    {
+      "budget": "top 10%",
+      "contacts": 1362,
+      "who": "model",
+      "precision": 0.2878,
+      "precision_95ci": [
+        0.261,
+        0.3161
+      ],
+      "recall": 0.295,
+      "lift": 2.95,
+      "TP": 392,
+      "FP": 970,
+      "FN": 937,
+      "TN": 11325,
+      "net_per_1000_brl": 378.0
+    },
+    {
+      "budget": "top 20%",
+      "contacts": 2724,
+      "who": "rule",
+      "precision": 0.2004,
+      "precision_95ci": [
+        0.1847,
+        0.2157
+      ],
+      "recall": 0.4108,
+      "lift": 2.05,
+      "TP": 546,
+      "FP": 2178,
+      "FN": 783,
+      "TN": 10117,
+      "net_per_1000_brl": -496.0
+    },
+    {
+      "budget": "top 20%",
+      "contacts": 2724,
+      "who": "model",
+      "precision": 0.2327,
+      "precision_95ci": [
+        0.2177,
+        0.2478
+      ],
+      "recall": 0.4771,
+      "lift": 2.39,
+      "TP": 634,
+      "FP": 2090,
+      "FN": 695,
+      "TN": 10205,
+      "net_per_1000_brl": -173.0
+    },
+    {
+      "budget": "model above p*=0.25",
+      "contacts": 1182,
+      "who": "rule",
+      "precision": 0.1574,
+      "precision_95ci": [
+        0.1362,
+        0.1756
+      ],
+      "recall": 0.14,
+      "lift": 1.61,
+      "TP": 186,
+      "FP": 996,
+      "FN": 1143,
+      "TN": 11299,
+      "net_per_1000_brl": -926.0
+    },
+    {
+      "budget": "model above p*=0.25",
+      "contacts": 1182,
+      "who": "model",
+      "precision": 0.3003,
+      "precision_95ci": [
+        0.2728,
+        0.3266
+      ],
+      "recall": 0.2671,
+      "lift": 3.08,
+      "TP": 355,
+      "FP": 827,
+      "FN": 974,
+      "TN": 11468,
+      "net_per_1000_brl": 503.0
+    }
+  ]
+}
